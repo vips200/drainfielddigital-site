@@ -278,6 +278,27 @@
       opacity: 0.75;
     }
 
+    /* Try it live callout */
+    .try-live { padding: 0 0 48px; }
+    .live-box {
+      max-width: 640px;
+      margin: 0 auto;
+      background: var(--light);
+      border: 1px solid var(--border);
+      border-top: 4px solid var(--green);
+      border-radius: 12px;
+      padding: 28px;
+      text-align: center;
+    }
+    .live-box h2 { margin-bottom: 16px; }
+    .live-box .btn { font-size: 1.15rem; padding: 16px 32px; }
+    .live-box .live-steps { margin: 18px auto 0; max-width: 520px; }
+    .live-box .live-fine { margin: 10px 0 0; font-size: 0.85rem; color: var(--muted); }
+    @media (max-width: 600px) {
+      .try-live { padding-bottom: 40px; }
+      .live-box { padding: 24px 20px; }
+    }
+
     /* Sticky call bar: phones only (hidden on desktop). */
     .call-bar { display: none; }
 
@@ -376,6 +397,18 @@
     </div>
   </section>
 
+  <!-- Try it live: public demo line -->
+  <section class="try-live" id="try-it-live">
+    <div class="wrap">
+      <div class="live-box">
+        <h2>Try it live right now</h2>
+        <a class="btn" href="tel:+13213423486">Call (321) 342-3486</a>
+        <p class="live-steps">Call from your cell, listen to the short greeting, and hang up. You'll get a missed-call text in seconds. Reply to it to see the back-and-forth too.</p>
+        <p class="live-fine">Msg &amp; data rates may apply. Reply STOP to opt out.</p>
+      </div>
+    </div>
+  </section>
+
   <!-- 1b. Why missed calls cost you jobs -->
   <section class="stats" id="why">
     <div class="wrap">
@@ -408,8 +441,8 @@
       <div class="grid">
         <div class="card">
           <span class="num">1</span>
-          <h3>Your calls ring your cell, like normal</h3>
-          <p>We give you a local number that rings straight to your cell phone. Nothing changes about how you answer.</p>
+          <h3>Keep the number on your trucks</h3>
+          <p>Customers keep calling the exact business number already on your trucks and Google listing. We connect it in minutes by forwarding only missed or busy calls, and your phone still rings first. Prefer a separate line? We can give you a new local tracking number instead.</p>
         </div>
         <div class="card">
           <span class="num">2</span>
@@ -502,7 +535,7 @@
       <h2>Common questions</h2>
       <details>
         <summary>Do I need a new phone?</summary>
-        <p>No. You keep the phone and the number you have now. The local number we give you simply rings your cell like any other call.</p>
+        <p>No. You keep your phone, and you keep the exact business number already on your trucks and your Google listing. We connect it in minutes by forwarding only the calls you miss or can't take, so your phone still rings first. If you'd rather keep things separate, we can give you a new local tracking number instead.</p>
       </details>
       <details>
         <summary>Will customers know it's automated?</summary>
@@ -522,7 +555,7 @@
       </details>
       <details>
         <summary>How fast can you set it up?</summary>
-        <p>Usually within 2 to 3 weeks, since new business texting numbers need carrier approval. Most of what we need comes from one short call with you: your business name, hours, and how you'd like the text to read.</p>
+        <p>Connecting your phone takes just a few minutes. The 2 to 3 weeks is only waiting on carrier approval for your business texting number. Most of what we need comes from one short call with you: your business name, hours, and how you'd like the text to read.</p>
       </details>
     </div>
   </section>
