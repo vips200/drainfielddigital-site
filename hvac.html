@@ -286,6 +286,14 @@
       opacity: 0.75;
     }
 
+    /* Get started + Book a call side by side (offer box and footer are navy) */
+    .btn-row { display: flex; gap: 12px; flex-wrap: wrap; justify-content: center; }
+    .btn.outline-light { background: transparent; color: #fff; border: 2px solid #fff; }
+    .btn.outline-light:hover { background: #fff; color: var(--navy); }
+    @media (max-width: 600px) {
+      .btn-row { flex-direction: column; }
+    }
+
     /* Try it live callout */
     .try-live { padding: 0 0 48px; }
     .live-box {
@@ -439,7 +447,8 @@
       <h1>No-cool call in July? Don&#x27;t let it go to voicemail.</h1>
       <p class="lead">When you&#x27;re up in an attic or on a rooftop unit and can&#x27;t pick up, your caller gets a text from your business in seconds, so they wait for you instead of calling the next AC company on Google.</p>
       <div class="actions">
-        <a class="btn" href="#contact">Book a free 15-minute call</a>
+        <a class="btn" href="get-started.html">Get started</a>
+        <a class="btn outline" href="#contact">Book a free 15-minute call</a>
         <a class="btn outline" href="#how-it-works">See how it works</a>
       </div>
       <p class="note">Built for owner-operated HVAC shops across Brevard County and the Space Coast.</p>
@@ -585,7 +594,10 @@
         <p class="guarantee"><span>Try Base free for 30 days.</span> No setup fee.</p>
         <p class="fine">Your free month starts when texting goes live. After 30 days, continue at $297/month only if you choose to. Otherwise, we discontinue the service and you owe nothing.</p>
         <!-- END OFFER -->
-        <a class="btn" href="#contact">Book a free 15-minute call</a>
+        <div class="btn-row">
+          <a class="btn" href="get-started.html">Get started</a>
+          <a class="btn outline-light" href="#contact">Book a free 15-minute call</a>
+        </div>
       </div>
     </div>
   </section>
@@ -643,7 +655,10 @@
     <div class="wrap">
       <h2>Stop losing jobs to missed calls</h2>
       <p>Book a free 15-minute call. We'll walk you through how it works and answer your questions. No pressure.</p>
-      <a class="btn" href="mailto:hello@drainfielddigital.com?subject=Free%2015-minute%20call">Book a free 15-minute call</a>
+      <div class="btn-row">
+        <a class="btn" href="get-started.html">Get started</a>
+        <a class="btn outline-light" href="mailto:hello@drainfielddigital.com?subject=Free%2015-minute%20call">Book a free 15-minute call</a>
+      </div>
       <p class="email">Or email us at <a href="mailto:hello@drainfielddigital.com">hello@drainfielddigital.com</a></p>
       <p class="sms-notice"><strong>Text messages:</strong> callers who reach our line at (321) 342-3486 and miss us get one text back to follow up. Message and data rates may apply. Reply STOP to opt out, HELP for help. We do not sell or share your SMS opt-in data or personal information with third parties for marketing purposes.</p>
       <p class="legal"><a href="privacy.html">Privacy Policy</a> &middot; <a href="terms.html">Terms &amp; Conditions</a><br>Also serving Brevard <a href="/">septic companies</a> and <a href="plumbers.html">plumbers</a>.<br>&copy; 2026 Drainfield Digital, a business of Terry Rossi, sole proprietor, Florida. Missed-call text back for HVAC contractors in Brevard County.</p>
