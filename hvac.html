@@ -3,13 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Missed-Call Text Back for Brevard County HVAC Contractors | Drainfield Digital</title>
-  <meta name="description" content="When you can&#x27;t pick up, homeowners with no AC get a text from your business in seconds, so they wait for you instead of calling the next HVAC company. Serving Melbourne, Palm Bay and the rest of the Space Coast.">
+  <title>Missed-Call Text Back for HVAC Contractors | Drainfield Digital</title>
+  <meta name="description" content="When you can&#x27;t pick up, homeowners with no AC get a text from your business in seconds, so they wait for you instead of calling the next HVAC company. Built for owner-operated HVAC shops.">
   <link rel="canonical" href="https://drainfielddigital.com/hvac.html">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Drainfield Digital">
-  <meta property="og:title" content="Missed-call text back for Brevard HVAC contractors">
-  <meta property="og:description" content="When you can&#x27;t pick up, homeowners with no AC get a text from your business in seconds, so they wait for you instead of calling the next HVAC company. Serving Melbourne, Palm Bay and the rest of the Space Coast.">
+  <meta property="og:title" content="Missed-call text back for HVAC contractors">
+  <meta property="og:description" content="When you can&#x27;t pick up, homeowners with no AC get a text from your business in seconds, so they wait for you instead of calling the next HVAC company. Built for owner-operated HVAC shops.">
   <meta property="og:url" content="https://drainfielddigital.com/hvac.html">
   <meta property="og:image" content="https://drainfielddigital.com/logo.png">
   <meta name="twitter:card" content="summary">
@@ -294,6 +294,24 @@
       .btn-row { flex-direction: column; }
     }
 
+    /* Demo video (vertical 1080x1920) */
+    .demo-video { padding: 0 0 48px; }
+    .demo-video h2 { text-align: center; }
+    .demo-video video {
+      display: block;
+      width: 100%;
+      max-width: 360px;
+      height: auto;
+      aspect-ratio: 9 / 16;
+      margin: 0 auto;
+      border-radius: 12px;
+      background: #000;
+    }
+    @media (max-width: 600px) {
+      .demo-video { padding-bottom: 40px; }
+      .demo-video video { max-width: 100%; }
+    }
+
     /* Try it live callout */
     .try-live { padding: 0 0 48px; }
     .live-box {
@@ -319,21 +337,35 @@
     .call-bar { display: none; }
 
     /* Trade links in the header */
-    .trades { display: flex; gap: 22px; margin-left: auto; }
+    /* Pill buttons; the current page's pill is filled green. */
+    .trades { display: flex; gap: 10px; margin-left: auto; }
     .trades a {
       color: var(--navy);
       text-decoration: none;
-      font-weight: 600;
-      padding: 4px 0;
-      border-bottom: 2px solid transparent;
+      font-weight: 700;
+      font-size: 1.1rem;
+      line-height: 1;
+      padding: 11px 20px;
+      border: 1.5px solid #c9d0db;
+      border-radius: 999px;
+      background: #fff;
+      white-space: nowrap;
     }
-    .trades a:hover { border-bottom-color: var(--border); }
-    .trades a[aria-current="page"] { color: var(--green-dark, #248440); border-bottom-color: var(--green); }
+    .trades a:hover { border-color: var(--navy); }
+    .trades a:focus-visible { outline: 2px solid var(--green); outline-offset: 2px; }
+    .trades a[aria-current="page"] { background: var(--green); border-color: var(--green); color: #fff; }
+    .trades a[aria-current="page"]:hover { background: var(--green-dark); border-color: var(--green-dark); }
+    /* Not enough room for logo + pills + button on one line: pills get their own row under the logo. */
+    @media (max-width: 860px) {
+      .nav { flex-wrap: wrap; row-gap: 12px; }
+      .trades { order: 3; flex-basis: 100%; margin-left: 0; }
+    }
 
     @media (max-width: 600px) {
-      /* Trade links: same row as the logo if they fit, otherwise wrap under it. */
-      .nav { flex-wrap: wrap; row-gap: 0; column-gap: 14px; }
-      .trades { gap: 22px; font-size: 0.95rem; flex-basis: 100%; margin-left: 0; padding-bottom: 2px; }
+      /* Trade pills: their own row under the logo, sharing the width evenly. */
+      .nav { flex-wrap: wrap; row-gap: 10px; column-gap: 14px; }
+      .trades { gap: 8px; flex-basis: 100%; margin-left: 0; padding-bottom: 2px; }
+      .trades a { flex: 1 1 0; text-align: center; font-size: 1rem; padding: 11px 8px; }
       body { font-size: 16px; }
       .wrap {
         padding-left: max(20px, env(safe-area-inset-left));
@@ -451,7 +483,19 @@
         <a class="btn outline" href="#contact">Book a free 15-minute call</a>
         <a class="btn outline" href="#how-it-works">See how it works</a>
       </div>
-      <p class="note">Built for owner-operated HVAC shops across Brevard County and the Space Coast.</p>
+      <p class="note">Serving HVAC contractors.</p>
+    </div>
+  </section>
+
+  <!-- Demo video -->
+  <section class="demo-video" id="demo-video">
+    <div class="wrap">
+      <h2>See how it works in 30 seconds</h2>
+      <video controls playsinline preload="metadata" poster="hvac-demo-poster.jpg">
+        <source src="hvac-demo.mp4" type="video/mp4">
+        <track kind="captions" src="hvac-demo.vtt" srclang="en" label="English" default>
+        Your browser doesn't support video. <a href="hvac-demo.mp4">Download the demo video</a>.
+      </video>
     </div>
   </section>
 
@@ -482,7 +526,7 @@
         </div>
         <div class="card pain">
           <h3>Heat on the rare cold night</h3>
-          <p>It doesn&#x27;t happen often on the Space Coast, but when it does, everyone calls at once.</p>
+          <p>It doesn&#x27;t happen often in Florida, but when it does, everyone calls at once.</p>
         </div>
         <div class="card pain">
           <h3>Maintenance-plan leads</h3>
@@ -605,8 +649,8 @@
   <!-- 8. Service area -->
   <section class="alt" id="areas">
     <div class="wrap">
-      <h2>Serving HVAC contractors throughout Brevard County</h2>
-      <p class="section-intro">Across the Space Coast, including Melbourne, Palm Bay, Titusville, Cocoa, Merritt Island, Viera and Rockledge.</p>
+      <h2>Serving septic, plumbing, and HVAC shops</h2>
+      <p class="section-intro">Built for owner-operated shops that spend the day on jobs, not next to the phone.</p>
     </div>
   </section>
 
@@ -640,8 +684,8 @@
         <p>That's fine. The text only goes out when a call isn't answered, so it covers the gaps: lunch breaks, busy lines, two calls at once, and after hours.</p>
       </details>
       <details>
-        <summary>What areas do you serve?</summary>
-        <p>We serve HVAC contractors throughout Brevard County, from Titusville to Palm Bay.</p>
+        <summary>Who do you work with?</summary>
+        <p>Owner-operated septic, plumbing, and HVAC shops. Setup happens over one short call, so there&#x27;s no office visit.</p>
       </details>
       <details>
         <summary>How fast can you set it up?</summary>
@@ -661,7 +705,7 @@
       </div>
       <p class="email">Or email us at <a href="mailto:hello@drainfielddigital.com">hello@drainfielddigital.com</a></p>
       <p class="sms-notice"><strong>Text messages:</strong> callers who reach our line at (321) 342-3486 and miss us get one text back to follow up. Message and data rates may apply. Reply STOP to opt out, HELP for help. We do not sell or share your SMS opt-in data or personal information with third parties for marketing purposes.</p>
-      <p class="legal"><a href="privacy.html">Privacy Policy</a> &middot; <a href="terms.html">Terms &amp; Conditions</a><br>Also serving Brevard <a href="/">septic companies</a> and <a href="plumbers.html">plumbers</a>.<br>&copy; 2026 Drainfield Digital, a business of Terry Rossi, sole proprietor, Florida. Missed-call text back for HVAC contractors in Brevard County.</p>
+      <p class="legal"><a href="privacy.html">Privacy Policy</a> &middot; <a href="terms.html">Terms &amp; Conditions</a><br>Also serving <a href="/">septic companies</a> and <a href="plumbers.html">plumbers</a>.<br>&copy; 2026 Drainfield Digital, a business of Terry Rossi, sole proprietor, Florida. Missed-call text back for HVAC contractors.</p>
     </div>
   </footer>
 
