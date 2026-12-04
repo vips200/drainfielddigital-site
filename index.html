@@ -406,6 +406,45 @@
       }
       .call-bar .btn { min-height: 54px; }
     }
+
+    /* Example text conversation */
+    .thread {
+      max-width: 440px;
+      margin: 0 auto;
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px 16px 16px;
+    }
+    .thread .event {
+      text-align: center;
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin: 4px 0 14px;
+    }
+    .thread .msg { margin: 0 0 12px; display: flex; flex-direction: column; }
+    .thread .msg.out { align-items: flex-end; }
+    .thread .msg.in { align-items: flex-start; }
+    .thread .who { font-size: 0.72rem; color: var(--muted); margin: 0 6px 3px; }
+    .thread .bubble {
+      max-width: 85%;
+      padding: 10px 14px;
+      border-radius: 18px;
+      line-height: 1.4;
+      font-size: 0.97rem;
+      margin: 0;
+    }
+    .thread .out .bubble { background: var(--navy); color: #fff; border-bottom-right-radius: 6px; }
+    .thread .in .bubble { background: #e9edf3; color: var(--text); border-bottom-left-radius: 6px; }
+    .thread .booked {
+      text-align: center;
+      font-weight: 700;
+      color: var(--green-dark);
+      border-top: 1px solid var(--border);
+      padding-top: 12px;
+      margin: 16px 0 0;
+    }
+    .example-note { text-align: center; font-size: 0.85rem; color: var(--muted); margin: 14px 0 0; }
   </style>
 </head>
 <body>
@@ -459,6 +498,23 @@
         <p class="live-steps">Call from your cell, listen to the short greeting, and hang up. You'll get a missed-call text in seconds. Reply to it to see the back-and-forth too.</p>
         <p class="live-fine">Msg &amp; data rates may apply. Reply STOP to opt out.</p>
       </div>
+    </div>
+  </section>
+
+  <!-- Example conversation -->
+  <section id="example">
+    <div class="wrap">
+      <h2>What your caller sees</h2>
+      <p class="section-intro">A missed call turns into a text conversation instead of a lost customer.</p>
+      <div class="thread" role="img" aria-label="Example text conversation">
+        <p class="event">Missed call · Monday 4:10 PM</p>
+        <div class="msg out"><span class="who">Automatic text from your business</span><p class="bubble">Hi, it&#x27;s Your Septic Co. Sorry we missed your call, we&#x27;re out on a job. What&#x27;s going on? We&#x27;ll get right back to you.</p></div>
+        <div class="msg in"><span class="who">Homeowner</span><p class="bubble">Toilets are backing up and it smells near the tank in the yard. We&#x27;re in Palm Bay. Can someone come today?</p></div>
+        <div class="msg out"><span class="who">You, from your phone</span><p class="bubble">Hold off on running water and laundry for now. I can be there by 6. Do you know when it was last pumped?</p></div>
+        <div class="msg in"><span class="who">Homeowner</span><p class="bubble">Not sure, maybe 5 years ago? Thank you!</p></div>
+        <p class="booked">Job booked: today, 6:00 PM</p>
+      </div>
+      <p class="example-note">Example conversation. Your text is written with you, in your business's name.</p>
     </div>
   </section>
 
