@@ -82,6 +82,8 @@
       appearance: none;
     }
     .field textarea { min-height: 96px; resize: vertical; }
+    /* Tapping a field scrolls it well clear of the on-screen keyboard. */
+    .field input, .field textarea { scroll-margin-bottom: 320px; }
     .field input:focus, .field textarea:focus { outline: 2px solid var(--green); outline-offset: 1px; border-color: var(--green); }
     fieldset.field { border: 0; padding: 0; margin: 0 0 22px; min-width: 0; }
     .choices { display: flex; gap: 10px; flex-wrap: wrap; }
@@ -112,7 +114,8 @@
       }
       .brand { padding: 10px 0; }
       .brand img { height: 100px; margin: -28px 0; }
-      .signup { padding: 20px 0 calc(40px + env(safe-area-inset-bottom)); }
+      /* Extra room at the bottom so Notes can scroll above the iPhone keyboard. */
+      .signup { padding: 20px 0 calc(340px + env(safe-area-inset-bottom)); }
       .signup-box { padding: 24px 18px; }
       .signup-box h1 { font-size: clamp(1.45rem, 7vw, 1.7rem); }
       .btn { display: block; width: 100%; text-align: center; min-height: 52px; padding: 15px 20px; }
