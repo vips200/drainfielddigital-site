@@ -137,11 +137,8 @@
         <h1>New client form</h1>
         <p class="intro">Fill this out with the owner. Chris gets the details and sets up their line.</p>
 
-        <form action="https://formsubmit.co/hello@drainfielddigital.com" method="POST">
-          <input type="hidden" name="_subject" value="New Client Onboard — Drainfield Digital">
-          <input type="hidden" name="_next" value="https://drainfielddigital.com/onboard/thanks.html">
-          <input type="hidden" name="_template" value="table">
-          <input type="hidden" name="_webhook" value="https://demo-line-screening-5824.twil.io/signup-alert">
+        <form action="https://demo-line-screening-5824.twil.io/signup-alert" method="POST">
+          <input type="hidden" name="_source" value="onboard">
           <div class="hp" aria-hidden="true">
             <label for="f-honey">Leave this field empty</label>
             <input type="text" id="f-honey" name="_honey" tabindex="-1" autocomplete="off">
