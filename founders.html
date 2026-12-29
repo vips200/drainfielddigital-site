@@ -1,0 +1,626 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Become a Founding Customer | Drainfield Digital</title>
+  <meta name="description" content="Founding customer offer: $197/month for the first 20 Brevard County septic, plumbing and HVAC businesses. First 30 days free, no setup fee, no contract.">
+  <link rel="canonical" href="https://drainfielddigital.com/founders">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Drainfield Digital">
+  <meta property="og:title" content="Become a founding customer">
+  <meta property="og:description" content="Founding customer offer: $197/month for the first 20 Brevard County septic, plumbing and HVAC businesses. First 30 days free, no setup fee, no contract.">
+  <meta property="og:url" content="https://drainfielddigital.com/founders">
+  <meta property="og:image" content="https://drainfielddigital.com/logo.png">
+  <meta name="twitter:card" content="summary">
+  <style>
+    :root {
+      --navy: #0E2148;
+      --green: #2EA650;
+      --green-dark: #248440;
+      --text: #1f2937;
+      --muted: #5b6472;
+      --light: #f4f6f9;
+      --border: #e3e7ee;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      color: var(--text);
+      background: #fff;
+      line-height: 1.6;
+      font-size: 17px;
+    }
+    .wrap { max-width: 960px; margin: 0 auto; padding: 0 20px; }
+    h1, h2, h3 { color: var(--navy); line-height: 1.2; margin: 0 0 12px; }
+    h1 { font-size: 2.4rem; }
+    h2 { font-size: 1.7rem; margin-bottom: 20px; }
+    h3 { font-size: 1.15rem; }
+    p { margin: 0 0 16px; }
+    section { padding: 56px 0; }
+    section.alt { background: var(--light); }
+    .section-intro { color: var(--muted); max-width: 640px; }
+
+    /* Header */
+    header {
+      border-bottom: 1px solid var(--border);
+      background: #fff;
+      overflow: hidden; /* keeps the logo's blank margins off the border */
+    }
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 14px 0;
+      gap: 16px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--navy);
+      font-weight: 700;
+      font-size: 1.15rem;
+    }
+    /* logo.png has wide blank space baked in (the artwork is ~44% of the
+       image height), so the image is sized up and pulled in with negative
+       margins to show ~56px of visible logo. */
+    .brand img {
+      height: 128px;
+      width: auto;
+      display: block;
+      margin: -36px 0;
+    }
+    .nav a.btn { font-size: 1rem; padding: 12px 20px; }
+
+    /* Buttons */
+    .btn {
+      display: inline-block;
+      background: var(--green);
+      color: #fff;
+      text-decoration: none;
+      font-weight: 700;
+      padding: 14px 24px;
+      border-radius: 8px;
+      border: 0;
+      transition: background 0.15s;
+    }
+    .btn:hover { background: var(--green-dark); }
+    .btn.outline {
+      background: transparent;
+      color: var(--navy);
+      border: 2px solid var(--navy);
+    }
+    .btn.outline:hover { background: var(--navy); color: #fff; }
+
+    /* Hero */
+    .hero { padding: 72px 0; }
+    .hero h1 { max-width: 720px; }
+    .hero p.lead { font-size: 1.2rem; color: var(--muted); max-width: 620px; }
+    .hero .actions { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 24px; }
+    .hero .note { font-size: 0.95rem; color: var(--muted); margin-top: 14px; }
+
+    /* Cards */
+    .grid {
+      display: grid;
+      gap: 20px;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    }
+    .card {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 24px;
+    }
+    .card p:last-child { margin-bottom: 0; }
+    .card .num {
+      display: inline-block;
+      background: var(--navy);
+      color: #fff;
+      font-weight: 700;
+      width: 32px; height: 32px;
+      line-height: 32px;
+      text-align: center;
+      border-radius: 50%;
+      margin-bottom: 12px;
+    }
+
+    /* Stat cards (right below the hero, so less top padding) */
+    .stats { padding-top: 8px; }
+    .stat { border-top: 4px solid var(--green); display: flex; flex-direction: column; }
+    .stat .figure {
+      font-size: 2rem;
+      font-weight: 800;
+      color: var(--navy);
+      line-height: 1.1;
+      margin-bottom: 10px;
+    }
+    .stat .source {
+      margin-top: auto;
+      padding-top: 12px;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+    .stat .source a { color: var(--muted); }
+
+    /* Package */
+    .package {
+      background: #fff;
+      border: 2px solid var(--navy);
+      border-radius: 12px;
+      padding: 28px;
+    }
+    .package h3 { font-size: 1.3rem; }
+    .checklist { list-style: none; margin: 0; padding: 0; }
+    .checklist li {
+      position: relative;
+      padding: 12px 0 12px 36px;
+      border-bottom: 1px solid var(--border);
+    }
+    .checklist li:last-child { border-bottom: 0; padding-bottom: 0; }
+    .checklist li::before {
+      content: "";
+      position: absolute;
+      left: 0; top: 15px;
+      width: 22px; height: 22px;
+      border-radius: 50%;
+      background: var(--green);
+    }
+    .checklist li::after {
+      content: "";
+      position: absolute;
+      left: 8px; top: 19px;
+      width: 5px; height: 10px;
+      border: solid #fff;
+      border-width: 0 2.5px 2.5px 0;
+      transform: rotate(45deg);
+    }
+    .checklist strong { color: var(--navy); display: block; }
+    .addon {
+      margin-top: 20px;
+      border: 1px dashed #b9c2d0;
+      border-radius: 10px;
+      padding: 20px 24px;
+      background: #fff;
+    }
+    .addon .tag {
+      display: inline-block;
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 6px;
+    }
+    .addon ul { margin: 8px 0 12px; padding-left: 20px; }
+    .addon p:last-child { margin-bottom: 0; color: var(--muted); font-size: 0.95rem; }
+
+    /* Offer */
+    .offer {
+      background: var(--navy);
+      color: #fff;
+      border-radius: 12px;
+      padding: 40px 32px;
+      text-align: center;
+    }
+    .offer h2 { color: #fff; }
+    .offer .guarantee {
+      font-size: 1.45rem;
+      font-weight: 700;
+      line-height: 1.35;
+      max-width: 620px;
+      margin: 0 auto 16px;
+    }
+    .offer .guarantee span { color: #7fdc9a; }
+    .offer .fine { opacity: 0.85; max-width: 560px; margin: 0 auto 24px; }
+
+    /* Math */
+    .math { text-align: center; }
+    .math .big {
+      font-size: 2rem;
+      font-weight: 800;
+      color: var(--navy);
+      line-height: 1.2;
+      max-width: 640px;
+      margin: 0 auto 16px;
+    }
+    .math p { max-width: 600px; margin-left: auto; margin-right: auto; color: var(--muted); }
+
+    /* FAQ: padding lives on the summary so the whole row is the tap target. */
+    details { border-bottom: 1px solid var(--border); }
+    /* Plain block summary (not flex): flex on <summary> is buggy in older
+       Safari/iOS and Chrome and can stop rows showing or opening. */
+    details summary {
+      display: block;
+      position: relative;
+      cursor: pointer;
+      font-weight: 700;
+      color: var(--navy);
+      list-style: none;
+      padding: 16px 36px 16px 0;
+      min-height: 48px;
+      line-height: 1.6;
+      -webkit-tap-highlight-color: transparent;
+    }
+    details summary::-webkit-details-marker { display: none; }
+    details summary::marker { content: ""; }
+    details summary::after {
+      content: "+";
+      position: absolute;
+      right: 4px;
+      top: 50%;
+      transform: translateY(-50%);
+      font-size: 1.3rem;
+      line-height: 1;
+      color: var(--green);
+    }
+    details[open] summary::after { content: "–"; }
+    details summary:focus-visible { outline: 2px solid var(--green); outline-offset: 2px; }
+    details p { margin: -4px 0 30px; color: var(--muted); }
+
+    /* Footer with contact */
+    footer {
+      background: var(--navy);
+      color: #fff;
+      text-align: center;
+      padding: 56px 0 28px;
+    }
+    footer h2 { color: #fff; }
+    footer p { max-width: 560px; margin-left: auto; margin-right: auto; opacity: 0.9; }
+    footer .email { margin-top: 16px; font-size: 0.95rem; }
+    footer .email a { color: #fff; }
+    footer .legal {
+      margin-top: 40px;
+      padding-top: 20px;
+      border-top: 1px solid rgba(255,255,255,0.15);
+      font-size: 0.9rem;
+      opacity: 0.7;
+    }
+    footer .legal a { color: #fff; }
+    footer .sms-notice {
+      margin-top: 32px;
+      font-size: 0.85rem;
+      opacity: 0.75;
+    }
+
+    /* Get started + Book a call side by side (offer box and footer are navy) */
+    .btn-row { display: flex; gap: 12px; flex-wrap: wrap; justify-content: center; }
+    .btn.outline-light { background: transparent; color: #fff; border: 2px solid #fff; }
+    .btn.outline-light:hover { background: #fff; color: var(--navy); }
+    @media (max-width: 600px) {
+      .btn-row { flex-direction: column; }
+    }
+
+    /* Demo video (vertical 1080x1920) */
+    .demo-video { padding: 0 0 48px; }
+    .demo-video h2 { text-align: center; }
+    .demo-video video {
+      display: block;
+      width: 100%;
+      max-width: 360px;
+      height: auto;
+      aspect-ratio: 9 / 16;
+      margin: 0 auto;
+      border-radius: 12px;
+      background: #000;
+    }
+    @media (max-width: 600px) {
+      .demo-video { padding-bottom: 40px; }
+      .demo-video video { max-width: 100%; }
+    }
+
+    /* Try it live callout */
+    .try-live { padding: 0 0 48px; }
+    .live-box {
+      max-width: 640px;
+      margin: 0 auto;
+      background: var(--light);
+      border: 1px solid var(--border);
+      border-top: 4px solid var(--green);
+      border-radius: 12px;
+      padding: 28px;
+      text-align: center;
+    }
+    .live-box h2 { margin-bottom: 16px; }
+    .live-box .btn { font-size: 1.15rem; padding: 16px 32px; }
+    .live-box .live-steps { margin: 18px auto 0; max-width: 520px; }
+    .live-box .live-fine { margin: 10px 0 0; font-size: 0.85rem; color: var(--muted); }
+    @media (max-width: 600px) {
+      .try-live { padding-bottom: 40px; }
+      .live-box { padding: 24px 20px; }
+    }
+
+    /* Sticky call bar: phones only (hidden on desktop). */
+    .call-bar { display: none; }
+
+    /* Trade links in the header */
+    /* Pill buttons; the current page's pill is filled green. */
+    .trades { display: flex; gap: 10px; margin-left: auto; }
+    .trades a {
+      color: var(--navy);
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 1.1rem;
+      line-height: 1;
+      padding: 11px 20px;
+      border: 1.5px solid #c9d0db;
+      border-radius: 999px;
+      background: #fff;
+      white-space: nowrap;
+    }
+    .trades a:hover { border-color: var(--navy); }
+    .trades a:focus-visible { outline: 2px solid var(--green); outline-offset: 2px; }
+    .trades a[aria-current="page"] { background: var(--green); border-color: var(--green); color: #fff; }
+    .trades a[aria-current="page"]:hover { background: var(--green-dark); border-color: var(--green-dark); }
+    /* Not enough room for logo + pills + button on one line: pills get their own row under the logo. */
+    @media (max-width: 860px) {
+      .nav { flex-wrap: wrap; row-gap: 12px; }
+      .trades { order: 3; flex-basis: 100%; margin-left: 0; }
+    }
+
+    @media (max-width: 600px) {
+      /* Trade pills: their own row under the logo, sharing the width evenly. */
+      .nav { flex-wrap: wrap; row-gap: 10px; column-gap: 14px; }
+      .trades { gap: 8px; flex-basis: 100%; margin-left: 0; padding-bottom: 2px; }
+      .trades a { flex: 1 1 0; text-align: center; font-size: 1rem; padding: 11px 8px; }
+      body { font-size: 16px; }
+      .wrap {
+        padding-left: max(20px, env(safe-area-inset-left));
+        padding-right: max(20px, env(safe-area-inset-right));
+      }
+      /* Headlines scale with screen width so they don't fill the screen. */
+      h1 { font-size: clamp(1.7rem, 8.2vw, 2rem); }
+      h2 { font-size: clamp(1.25rem, 6vw, 1.4rem); }
+      section { padding: 40px 0; }
+      .hero { padding: 36px 0 40px; }
+      .hero p.lead { font-size: 1.05rem; }
+      .card { padding: 20px; }
+      .stats { padding-top: 0; }
+      .stat .figure { font-size: 1.7rem; }
+      .package { padding: 22px 20px; }
+      .addon { padding: 18px 20px; }
+      .nav { padding-top: 10px; padding-bottom: 10px; }
+      .nav a.btn { display: none; }
+      .brand img { height: 100px; margin: -28px 0; }
+      .offer { padding: 32px 20px; }
+      .offer .guarantee { font-size: 1.25rem; }
+      .math .big { font-size: 1.6rem; }
+      /* Extra bottom room (navy, not white) so the sticky bar never covers the footer. */
+      footer { padding: 44px 0 calc(28px + 76px + env(safe-area-inset-bottom)); }
+
+      /* Full-width, thumb-sized buttons. */
+      .hero .actions { flex-direction: column; }
+      .btn {
+        display: block;
+        width: 100%;
+        text-align: center;
+        min-height: 52px;
+        padding: 15px 20px;
+        font-size: 1.05rem;
+      }
+
+      .call-bar {
+        display: block;
+        position: fixed;
+        left: 0; right: 0; bottom: 0;
+        z-index: 50;
+        background: #fff;
+        border-top: 1px solid var(--border);
+        box-shadow: 0 -4px 14px rgba(14, 33, 72, 0.08);
+        padding: 10px max(16px, env(safe-area-inset-right)) calc(10px + env(safe-area-inset-bottom)) max(16px, env(safe-area-inset-left));
+      }
+      .call-bar .btn { min-height: 54px; }
+    }
+
+    @media (max-width: 360px) {
+      /* Very small phones: tighter pills so all four trades fit on one row. */
+      .trades { gap: 6px; }
+      .trades a { font-size: 0.875rem; padding: 10px 4px; }
+    }
+
+    /* Example text conversation */
+    .thread {
+      max-width: 440px;
+      margin: 0 auto;
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px 16px 16px;
+    }
+    .thread .event {
+      text-align: center;
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin: 4px 0 14px;
+    }
+    .thread .msg { margin: 0 0 12px; display: flex; flex-direction: column; }
+    .thread .msg.out { align-items: flex-end; }
+    .thread .msg.in { align-items: flex-start; }
+    .thread .who { font-size: 0.72rem; color: var(--muted); margin: 0 6px 3px; }
+    .thread .bubble {
+      max-width: 85%;
+      padding: 10px 14px;
+      border-radius: 18px;
+      line-height: 1.4;
+      font-size: 0.97rem;
+      margin: 0;
+    }
+    .thread .out .bubble { background: var(--navy); color: #fff; border-bottom-right-radius: 6px; }
+    .thread .in .bubble { background: #e9edf3; color: var(--text); border-bottom-left-radius: 6px; }
+    .thread .booked {
+      text-align: center;
+      font-weight: 700;
+      color: var(--green-dark);
+      border-top: 1px solid var(--border);
+      padding-top: 12px;
+      margin: 16px 0 0;
+    }
+    .example-note { text-align: center; font-size: 0.85rem; color: var(--muted); margin: 14px 0 0; }
+    .pain h3 { margin-bottom: 6px; }
+    .pain p { color: var(--muted); }
+
+    /* Founders page */
+    .founder-hero { padding: 56px 0 40px; }
+    .founder-hero h1 { margin-bottom: 18px; }
+    .price-card {
+      max-width: 640px;
+      background: #fff;
+      border: 1px solid var(--border);
+      border-top: 4px solid var(--green);
+      border-radius: 12px;
+      padding: 26px 28px;
+      margin-top: 8px;
+    }
+    .price-line { font-size: 1.15rem; margin-bottom: 6px; color: var(--navy); }
+    .price-line .big { font-size: 2.6rem; font-weight: 800; color: var(--navy); line-height: 1; }
+    .price-line .was { color: var(--muted); margin-left: 6px; }
+    .price-sub { color: var(--muted); margin-bottom: 16px; }
+    .terms { list-style: none; padding: 0; margin: 0 0 16px; display: grid; gap: 6px; }
+    .terms li { padding-left: 26px; position: relative; }
+    .terms li::before { content: "\2713"; position: absolute; left: 0; color: var(--green); font-weight: 800; }
+    .ends { font-size: 0.95rem; color: var(--muted); margin: 0; }
+    .demo-steps { text-align: left; max-width: 420px; margin: 20px auto 0; padding-left: 22px; }
+    .demo-steps li { margin-bottom: 6px; }
+    .founder-example {
+      max-width: 640px;
+      background: var(--light);
+      border-left: 4px solid var(--navy);
+      border-radius: 8px;
+      padding: 20px 22px;
+    }
+    .founder-example .label { display: inline-block; font-size: 0.8rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); margin-bottom: 6px; }
+    .founder-example .sum { font-size: 1.2rem; font-weight: 700; color: var(--navy); margin-bottom: 6px; }
+    .founder-example .fine { font-size: 0.9rem; color: var(--muted); margin: 0; }
+    .jeff-box { max-width: 640px; }
+    .jeff-box .btn-row { display: flex; gap: 12px; flex-wrap: wrap; margin: 8px 0 16px; }
+    .jeff-box a:not(.btn) { color: var(--navy); font-weight: 700; white-space: nowrap; }
+    .nowrap { white-space: nowrap; }
+    .jeff-box .not-demo { font-size: 0.95rem; color: var(--muted); }
+    @media (max-width: 600px) {
+      .founder-hero { padding: 32px 0 28px; }
+      .price-card { padding: 22px 20px; }
+      .price-line .big { font-size: 2.2rem; }
+      .jeff-box .btn-row { flex-direction: column; }
+      .jeff-box .btn-row .btn { text-align: center; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="/">
+        <img src="logo.png" alt="Drainfield Digital" width="1280" height="720" decoding="async">
+      </a>
+      <nav class="trades" aria-label="Trades we serve">
+        <a href="/">Septic</a>
+        <a href="/plumbers">Plumbers</a>
+        <a href="/hvac">HVAC</a>
+        <a href="/electricians">Electrical</a>
+      </nav>
+      <a class="btn" href="#contact">Book a free call</a>
+    </div>
+  </header>
+
+  <!-- Founding customer offer (reached from postcards and calls; not in the menu) -->
+  <section class="founder-hero alt" id="top">
+    <div class="wrap">
+      <h1>Become a founding customer.</h1>
+      <div class="price-card">
+        <p class="price-line"><span class="big">$197</span>/month <span class="was">(normally $297)</span></p>
+        <p class="price-sub">For our first 20 Brevard County service businesses: septic, plumbing, and HVAC.</p>
+        <ul class="terms">
+          <li>Locked in as long as you stay subscribed ($1,200 a year saved)</li>
+          <li>First 30 days free</li>
+          <li>No setup fee</li>
+          <li>No contract. Cancel anytime.</li>
+        </ul>
+        <p class="ends">Offer ends February 28, 2027, or when 20 spots are filled.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Try the live demo first -->
+  <section class="try-live" id="try-it-live" style="padding-top: 48px;">
+    <div class="wrap">
+      <div class="live-box">
+        <h2>Try the live demo first</h2>
+        <a class="btn" href="tel:+13213423486">Call (321) 342-3486</a>
+        <ol class="demo-steps">
+          <li>Call the number.</li>
+          <li>Let it ring, then hang up.</li>
+          <li>Watch the text that lands on your phone.</li>
+        </ol>
+        <p class="live-fine">Calling the demo line sends you one automated text. No salesperson.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- What's included (same wording as the trade pages) -->
+  <section class="alt" id="included">
+    <div class="wrap">
+      <h2>What's included</h2>
+      <div class="package">
+        <ul class="checklist">
+          <li><strong>Missed-call text back</strong>Every caller you can't answer gets a text from your business in seconds.</li>
+          <li><strong>Voicemail to text</strong>If a caller leaves a message after the tone, it's typed out and texted to you. Reply to that text and your answer goes straight to the caller.</li>
+          <li><strong>Keep your business number</strong>You keep your phone, and you keep the exact business number already on your trucks and your Google listing.</li>
+          <li><strong>Google review requests</strong>After a job, text "review" and your latest customer gets a short text with your Google review link. Each customer is asked at most once a year.</li>
+          <li><strong>Service and pumping reminders</strong>After a job, text "service" and that customer gets a reminder in a year (or text "service 6m" for 6 months). Septic shops text "pumped" after a pump-out for a reminder in 3 years (or "pumped 5y" for 5 years). Reminders only go to people who have called or texted your line.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Example math -->
+  <section id="example">
+    <div class="wrap">
+      <h2>What missed calls can cost</h2>
+      <div class="founder-example">
+        <span class="label">Example</span>
+        <p class="sum">5 missed jobs &times; $450 = $2,250</p>
+        <p>That's $2,250 in work that could have gone to a competitor.</p>
+        <p class="fine">Example only, not a promise.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Talk to Jeff -->
+  <section class="alt" id="start">
+    <div class="wrap">
+      <div class="jeff-box">
+        <h2>Questions or ready to start?</h2>
+        <p>Call or text Jeff: <a href="tel:+13215081010">321-508-1010</a></p>
+        <div class="btn-row">
+          <a class="btn" href="tel:+13215081010">Call Jeff</a>
+          <a class="btn outline" href="sms:+13215081010">Text Jeff</a>
+        </div>
+        <p class="not-demo">(321) 342-3486 is our automated demo line, not Jeff's number. To reach a person, use <span class="nowrap">321-508-1010</span>.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer id="contact">
+    <div class="wrap">
+      <h2>Stop losing jobs to missed calls</h2>
+      <p>Book a free 15-minute call. We'll walk you through how it works and answer your questions. No pressure.</p>
+      <div class="btn-row">
+        <a class="btn" href="get-started.html">Get started</a>
+        <a class="btn outline-light" href="mailto:hello@drainfielddigital.com?subject=Free%2015-minute%20call">Book a free 15-minute call</a>
+      </div>
+      <p class="email">Or email us at <a href="mailto:hello@drainfielddigital.com">hello@drainfielddigital.com</a></p>
+      <p class="sms-notice"><strong>Text messages:</strong> callers who reach our line at (321) 342-3486 and miss us get one text back to follow up. Message and data rates may apply. Reply STOP to opt out, HELP for help. We do not sell or share your SMS opt-in data or personal information with third parties for marketing purposes.</p>
+      <p class="legal"><a href="privacy.html">Privacy Policy</a> &middot; <a href="terms.html">Terms &amp; Conditions</a><br>Serving <a href="/">septic companies</a>, <a href="plumbers.html">plumbers</a>, <a href="hvac.html">HVAC contractors</a>, and <a href="electricians.html">electricians</a>.<br>&copy; 2026 Drainfield Digital, a business of Terry Rossi, sole proprietor, Florida. Missed-call text back for service businesses.</p>
+    </div>
+  </footer>
+
+  <div class="call-bar">
+    <a class="btn" href="tel:+13215081010">Call Jeff: 321-508-1010</a>
+  </div>
+
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "ab33cb8266674fc1b68f568c5b41d93e"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
