@@ -506,6 +506,17 @@
       .jeff-box .btn-row { flex-direction: column; }
       .jeff-box .btn-row .btn { text-align: center; }
     }
+
+    /* Job photo recap example (small phone mockup) */
+    .recap-example { margin: 14px 0 4px; max-width: 250px; }
+    .recap-example .ex-label { display: block; font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); margin-bottom: 6px; }
+    .recap-phone { background: #fff; border: 2px solid var(--navy); border-radius: 24px; padding: 10px 10px 16px; box-shadow: 0 6px 18px rgba(14, 33, 72, 0.10); }
+    .recap-phone .phone-top { text-align: center; font-size: 0.78rem; font-weight: 700; color: var(--navy); padding: 2px 0 8px; margin-bottom: 10px; border-bottom: 1px solid var(--border); }
+    .recap-phone .phone-top::before { content: ""; display: block; width: 44px; height: 5px; margin: 0 auto 8px; border-radius: 3px; background: var(--border); }
+    .recap-bubble { background: var(--light); border: 1px solid var(--border); border-radius: 14px 14px 14px 4px; padding: 6px; font-size: 0.82rem; line-height: 1.45; color: var(--text); }
+    .recap-bubble svg { display: block; width: 100%; height: auto; border-radius: 10px; margin-bottom: 6px; }
+    .recap-bubble p { margin: 0; padding: 0 4px 2px; }
+    .recap-bubble .stop { display: block; margin-top: 4px; font-size: 0.72rem; color: var(--muted); }
   </style>
 </head>
 <body>
@@ -569,6 +580,18 @@
           <li><strong>Voicemail to text</strong>If a caller leaves a message after the tone, it's typed out and texted to you. Reply to that text and your answer goes straight to the caller.</li>
           <li><strong>Keep your business number</strong>You keep your phone, and you keep the exact business number already on your trucks and your Google listing.</li>
           <li><strong>Google review requests</strong>After a job, text "review" and your latest customer gets a short text with your Google review link. Each customer is asked at most once a year.</li>
+          <li><strong>Job photo recaps</strong>After a job, text "recap" with a few photos and a quick note, and your customer gets them from your business number.
+            <figure class="recap-example" aria-label="Example job recap text">
+              <span class="ex-label">Example</span>
+              <div class="recap-phone">
+                <div class="phone-top">Your Business</div>
+                <div class="recap-bubble">
+                  <svg viewBox="0 0 160 96" role="img" aria-label="Drawing of a septic tank with its lid open" xmlns="http://www.w3.org/2000/svg"><rect width="160" height="96" fill="#dfe8f3"/><rect y="58" width="160" height="38" fill="#7a5c3e"/><rect y="54" width="160" height="6" fill="#2EA650"/><rect x="34" y="64" width="92" height="26" rx="8" fill="#9aa5b4"/><rect x="58" y="46" width="22" height="18" fill="#0E2148"/><rect x="54" y="42" width="30" height="6" rx="2" fill="#0E2148"/><rect x="96" y="50" width="14" height="14" fill="#0E2148"/><circle cx="132" cy="22" r="10" fill="#f5c542"/></svg>
+                  <p>Your Business: Here's a recap of today's job. Tank pumped, baffle replaced, all clear. Reply with any questions. <span class="stop">Reply STOP to opt out.</span></p>
+                </div>
+              </div>
+            </figure>
+          </li>
           <li><strong>Service and pumping reminders</strong>After a job, text "service" and that customer gets a reminder in a year (or text "service 6m" for 6 months). Septic shops text "pumped" after a pump-out for a reminder in 3 years (or "pumped 5y" for 5 years). Reminders only go to people who have called or texted your line.</li>
         </ul>
       </div>

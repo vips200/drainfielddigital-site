@@ -470,6 +470,17 @@
       .demo-strip { padding: 10px 0; font-size: 0.95rem; }
       .demo-strip a { display: inline-block; margin: 2px 0; padding: 4px 12px; background: var(--green); border-radius: 6px; text-decoration: none; }
     }
+
+    /* Job photo recap example (small phone mockup) */
+    .recap-example { margin: 14px 0 4px; max-width: 250px; }
+    .recap-example .ex-label { display: block; font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); margin-bottom: 6px; }
+    .recap-phone { background: #fff; border: 2px solid var(--navy); border-radius: 24px; padding: 10px 10px 16px; box-shadow: 0 6px 18px rgba(14, 33, 72, 0.10); }
+    .recap-phone .phone-top { text-align: center; font-size: 0.78rem; font-weight: 700; color: var(--navy); padding: 2px 0 8px; margin-bottom: 10px; border-bottom: 1px solid var(--border); }
+    .recap-phone .phone-top::before { content: ""; display: block; width: 44px; height: 5px; margin: 0 auto 8px; border-radius: 3px; background: var(--border); }
+    .recap-bubble { background: var(--light); border: 1px solid var(--border); border-radius: 14px 14px 14px 4px; padding: 6px; font-size: 0.82rem; line-height: 1.45; color: var(--text); }
+    .recap-bubble svg { display: block; width: 100%; height: auto; border-radius: 10px; margin-bottom: 6px; }
+    .recap-bubble p { margin: 0; padding: 0 4px 2px; }
+    .recap-bubble .stop { display: block; margin-top: 4px; font-size: 0.72rem; color: var(--muted); }
   </style>
   <script type="application/ld+json">
   {
@@ -667,6 +678,18 @@
           <li><strong>Service reminders</strong>After a job, text "service" and that customer gets a reminder in a year (or text "service 6m" for 6 months). Reminders only go to people who have called or texted your line.</li>
           <li><strong>After-hours text replies</strong>Calls that come in at night or on weekends get a text so the caller knows you'll be in touch.</li>
           <li><strong>Photos from customers</strong>Customers can reply with a photo of the problem, and it comes straight to your phone.</li>
+          <li><strong>Job photo recaps</strong>After a job, text "recap" with a few photos and a quick note, and your customer gets them from your business number.
+            <figure class="recap-example" aria-label="Example job recap text">
+              <span class="ex-label">Example</span>
+              <div class="recap-phone">
+                <div class="phone-top">Your Business</div>
+                <div class="recap-bubble">
+                  <svg viewBox="0 0 160 96" role="img" aria-label="Drawing of an electrical breaker panel" xmlns="http://www.w3.org/2000/svg"><rect width="160" height="96" fill="#dfe8f3"/><rect x="48" y="8" width="64" height="82" rx="4" fill="#9aa5b4"/><rect x="54" y="14" width="52" height="70" rx="2" fill="#0E2148"/><rect x="58" y="20" width="20" height="8" rx="1.5" fill="#2EA650"/><rect x="82" y="20" width="20" height="8" rx="1.5" fill="#dfe8f3"/><rect x="58" y="32" width="20" height="8" rx="1.5" fill="#dfe8f3"/><rect x="82" y="32" width="20" height="8" rx="1.5" fill="#dfe8f3"/><rect x="58" y="44" width="20" height="8" rx="1.5" fill="#dfe8f3"/><rect x="82" y="44" width="20" height="8" rx="1.5" fill="#2EA650"/><rect x="58" y="56" width="20" height="8" rx="1.5" fill="#2EA650"/><rect x="82" y="56" width="20" height="8" rx="1.5" fill="#dfe8f3"/><rect x="58" y="68" width="20" height="8" rx="1.5" fill="#dfe8f3"/><rect x="82" y="68" width="20" height="8" rx="1.5" fill="#dfe8f3"/></svg>
+                  <p>Your Business: Here's a recap of today's job. Two outlets replaced, breakers labeled, all circuits tested. Reply with any questions. <span class="stop">Reply STOP to opt out.</span></p>
+                </div>
+              </div>
+            </figure>
+          </li>
           <li><strong>Quote follow-ups</strong>After you send a quote, text "quote 450" and Base checks in with the customer on day 3 and day 10. It stops as soon as they reply.</li>
           <li><strong>Monthly results text</strong>Each month, a text shows the missed calls Base caught, voicemails, customer texts and photos, quote follow-ups, and what that work could be worth. Text "report" any time for this month's numbers.</li>
           <li><strong>One-text shortcuts</strong>Text "on the way" to let your latest customer know you're coming, or "commands" to see every shortcut.</li>
